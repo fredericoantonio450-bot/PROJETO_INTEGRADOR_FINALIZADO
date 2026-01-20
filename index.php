@@ -96,6 +96,7 @@
                                 <table class="table table-sm table-striped tabela-personalizada">
                                     <thead class="thead-light">
                                         <tr>
+                                            <th>Id</th>
                                             <th>Produto</th>
                                             <th>Quantidade</th>
                                             <th>Total</th>
@@ -104,6 +105,7 @@
                                     <tbody>
                                          <?php foreach ($dados as $dado): ?>
                                         <tr>
+                                            <td><?= $dado["id"]; ?></td>
                                             <td><?= $dado["nomeProduto"]; ?></td>
                                             <td><?= $dado["quantidadeProduto"]; ?></td>
                                             <td><?= $dado["precoProduto"]; ?></td>

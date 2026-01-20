@@ -4,16 +4,15 @@ include_once "connection.php";
 
 ///Lógica para Select 
 $id;
-if(!empty($_GET["id"])){
+if(!empty($_GET["id"]) ){
 
     $id = $_GET["id"];
 
 }
-
 // Novo Bloco: BUSCA DE TODOS OS CONTATOS 
 if(!empty($id)){
 
-    $contacts = "SELECT * FROM contatos WHERE id=:id";
+    $contacts = "SELECT * FROM tabelaprodutos WHERE id=:id";
 
     $sql = $conn->prepare($contacts);
 
@@ -22,14 +21,15 @@ if(!empty($id)){
     $sql->execute();
 
     $dado = $sql->fetch(PDO::FETCH_ASSOC);
+
 } else{
     $dados = [];
 
-    $contacts = "SELECT * FROM contatos";
+    $contacts = "SELECT * FROM tabelaprodutos";
 
     $sql = $conn->prepare($contacts);
 
-    // $sql->execute();
+    $sql->execute();
 
     $dados = $sql->fetchAll(PDO::FETCH_ASSOC);
 }
