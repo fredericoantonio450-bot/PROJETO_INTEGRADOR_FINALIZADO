@@ -1,4 +1,4 @@
-<?php include_once "config/process.php"; ?>
+<?php include_once "config/process.php"; ?> <!--Fazendo inclusão de um arquivo-->
 
 <!DOCTYPE html>
 <html lang="pt_br">
@@ -37,7 +37,7 @@
                     <section class="barra-lateral">
                         <div class="perfil-usuario">
                             <ion-icon class="icone-perfil" name="person-circle-outline" alt="usuario"></ion-icon>
-                            <p class="p-usuario">Olá, usuario(a)!</p>
+                            <p class="p-usuario"><a href="login.php">Olá, usuario(a)!</a></p>
                         </div>
                         <div class="todos-icones">
                             <ion-icon class="icones-laterais" name="settings-outline"></ion-icon>
@@ -103,12 +103,12 @@
                                         </tr>
                                     </thead>
                                     <tbody>
-                                         <?php foreach ($dados as $dado): ?>
+                                         <?php foreach($dados as $dado): ?>
                                         <tr>
                                             <td><?= $dado["id"]; ?></td>
-                                            <td><?= $dado["nomeProduto"]; ?></td>
-                                            <td><?= $dado["quantidadeProduto"]; ?></td>
-                                            <td><?= $dado["precoProduto"]; ?></td>
+                                            <td><?= $dado["Nome"]; ?></td>
+                                            <td><?= $dado["Quantidade"]; ?></td>
+                                            <td>R$: <?= $dado["Preco"]; ?></td>
                                         </tr>
                                         <tr>
                                         <!-- Novas vendas serão adicionadas aqui -->
@@ -118,7 +118,10 @@
                             </div>
                         </div>
                         <div class="mt-4 text-center saldo">
-                            <h5><strong>Saldo Geral:</strong> R$ 30,00</h5>
+
+                            <input type="hidden" name="saldoGeral" value="<?= $totalExibicao; ?>">
+
+                            <h5><strong >Saldo Geral:</strong>R$ <?= number_format($totalExibicao, 2, ",", "."); ?></h5>
                         </div>
                     </div>
                 </div>

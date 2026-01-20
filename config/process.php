@@ -33,6 +33,20 @@ if(!empty($id)){
 
     $dados = $sql->fetchAll(PDO::FETCH_ASSOC);
 }
+
+// Total de Compra
+
+$totalExibicao = 0;
+
+$query = "SELECT SUM(Preco * Quantidade) AS total FROM tabelaprodutos";
+$sql = $conn->prepare($query);
+$sql->execute();
+$resultado = $sql->fetch(PDO::FETCH_ASSOC);
+
+if($resultado && $resultado["total"] !== null){
+    $totalExibicao = $resultado["total"];
+}
+
 // Logica para iNSERT 
 
 $criarProduto = $_POST;
