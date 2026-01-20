@@ -21,6 +21,8 @@
                 <ion-icon name="person-circle-outline"></ion-icon>
             </div>
 
+<?php include_once "templates/backbtn.php"; ?>
+
             <!--cabeçalho-->
             <h1>LOGIN</h1>
             
