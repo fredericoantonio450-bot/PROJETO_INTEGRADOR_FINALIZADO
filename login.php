@@ -48,4 +48,5 @@
         </div>
     </div>
 </body>
+<?php include_once "Templates/footer.php"; ?> <!-- Fazendo inclusão do footer -->
 </html>
