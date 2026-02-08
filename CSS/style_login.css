@@ -1,0 +1,105 @@
+/* corpo do site */
+body {
+    background-color: #6aa6c7;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+}
+
+/* Centralização total da folha */
+.container-pai {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* título */
+h1 {
+    height: 50px;
+    font-weight: bold;
+    width: 350px;
+    font-size: 25px;
+    color: rgb(255, 255, 255);
+    background-color: #6aa6c7;
+    padding: 12px;
+    margin: 0 auto 20px auto;
+}
+
+/* formulário */
+.form-control {
+    width: 80%;
+    margin: 10px auto;
+}
+
+span {
+    color: rgb(82, 79, 253);
+}
+
+/* separação */
+.linha {
+    display: flex;
+    color: #f0ecec;
+    align-items: center;
+    text-align: center;
+    margin: 30px 20px;
+}
+.linha hr {
+    flex: 1;
+    border: none;
+    border-top: 2px dashed #b1b0b0;
+}
+.linha span {
+    padding: 0 10px;
+    color: #000000;
+    font-weight: bold;
+}
+
+/* folha da página */
+.folha {
+    background-color: #e4e0e0;
+    text-align: center;
+    border: solid 2px #ebebeb;
+    width: 90vw;
+    height: 90vh;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-y: auto;
+}
+
+/* ícone usuário */
+.usuario {
+    font-size: 80px;
+    margin-top: 10px;
+}
+
+.boxmodel-2 {
+    margin-top: 20px;
+}
+
+/* botões */
+.btn-outline-success {
+    width: 90px;
+    background-color: #6aa6c7;
+    border: solid #73acca;
+    color: #ebebeb;
+    margin-right: 20px;
+}
+.btn-outline-success:hover {
+    background-color: #e4e0e0;
+    color: #6aa6c7;
+    border: solid #6aa6c7;
+}
+
+.icone {
+    font-size: 25px;
+}
+
+a{
+    color: #fff;
+}
+
+.senha{
+    color:#3d67c2;
+}

@@ -1,0 +1,19 @@
+/*body*/
+.corpo{
+    background-color: #6aa6c7;
+}
+
+/* Vermelho para span*/
+span{
+    color: #a52a2a;
+}
+
+/*Estelizando um formulário*/
+.forma{
+    background-color: #e4e0e0;
+    border-radius: 5px;
+}
+
+a{
+    color: #fff;
+}
